@@ -1,0 +1,94 @@
+{
+  "cartas": [
+    {
+      "id": 1,
+      "nome": "Cavaleiro",
+      "tipo": "Tropa",
+      "raridade": "Comum",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 3,
+      "descricao": "Uma unidade corpo a corpo resistente e confiável."
+    },
+    {
+      "id": 2,
+      "nome": "Arqueiras",
+      "tipo": "Tropa",
+      "raridade": "Comum",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 3,
+      "descricao": "Atacam à distância em pares, boas para suporte."
+    },
+    {
+      "id": 3,
+      "nome": "Gigante",
+      "tipo": "Tropa",
+      "raridade": "Rara",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 5,
+      "descricao": "Tem muita vida e foca em construções."
+    },
+    {
+      "id": 4,
+      "nome": "Mosqueteira",
+      "tipo": "Tropa",
+      "raridade": "Rara",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 4,
+      "descricao": "Atira projéteis de longo alcance com bastante dano."
+    },
+    {
+      "id": 5,
+      "nome": "Mini P.E.K.K.A",
+      "tipo": "Tropa",
+      "raridade": "Rara",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 4,
+      "descricao": "Causa muito dano em um único alvo."
+    },
+    {
+      "id": 6,
+      "nome": "Bebê Dragão",
+      "tipo": "Tropa",
+      "raridade": "Épica",
+      "arena_desbloqueio": 2,
+      "custo_elixir": 4,
+      "descricao": "Ataca com fogo em área e é aéreo."
+    },
+    {
+      "id": 7,
+      "nome": "Bruxa",
+      "tipo": "Tropa",
+      "raridade": "Épica",
+      "arena_desbloqueio": 2,
+      "custo_elixir": 5,
+      "descricao": "Invoca esqueletos e lança magia em área."
+    },
+    {
+      "id": 8,
+      "nome": "Príncipe",
+      "tipo": "Tropa",
+      "raridade": "Épica",
+      "arena_desbloqueio": 1,
+      "custo_elixir": 5,
+      "descricao": "Causa grande dano com investida ao correr."
+    },
+    {
+      "id": 9,
+      "nome": "Exército de Esqueletos",
+      "tipo": "Tropa",
+      "raridade": "Comum",
+      "arena_desbloqueio": 2,
+      "custo_elixir": 3,
+      "descricao": "Um enxame de esqueletos que pode cercar inimigos."
+    },
+    {
+      "id": 10,
+      "nome": "Mago",
+      "tipo": "Tropa",
+      "raridade": "Rara",
+      "arena_desbloqueio": 5,
+      "custo_elixir": 5,
+      "descricao": "Dispara bolas de fogo em área causando bastante dano."
+    }
+  ]
+}
